@@ -1,0 +1,2 @@
+Faker>=24.0.0
+google-cloud-pubsub>=2.21.0
